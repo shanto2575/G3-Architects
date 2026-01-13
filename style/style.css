@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+}
+header{
+    background-color: rgba(255, 144, 14, 0.1);
+    
+}
+.nav{
+    max-width: 1280px;
+    margin: 0 auto;
+    
+}
+.navbar{
+    width: 1280px;
+    padding-top: 30px;
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.navbar ul {
+    display: flex;
+    gap: 30px;
+}
+.navbar ul li{
+    list-style: none;
+}
+.navbar ul li a{
+    text-decoration: none;
+}
+.hero-text{
+    width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero-text h2{
+    text-align: center;
+    font-size: 64px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.hero-text p{
+    font-size: 16px;
+    color: #727272;
+    margin-bottom: 20px;
+}
+.hero-text button{
+    background-color: #FF900E;
+    color: #FFFFFF;
+    font-size: medium;
+    padding: 9px;
+    margin: 16px;
+    border:none;
+    border-radius: 8px;
+}
+.img{
+    width: 1280px;
+    margin: 0 auto;
+}
+.img img{
+    width: 100%;
+    margin: 50px auto;
+}
+
+/* Features */
+main{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+.Features{
+    display: flex;
+    margin-top: 130px;
+}
+.Features-team-img{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 24px;
+    border-radius: 12px;
+}
+.Features-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: flex-start;
+    margin: 30px;
+    gap: 30px;
+}
+.Features-text h2{
+    font-size: 45px;
+    font-weight: 400;
+    color: #727272;
+}
+.Features-text .text-center{
+    color:#131313;
+    font-weight: bold;
+}
+.text-end{
+    color: #FF900E;
+    font-weight: bold;
+}
+.Features-text p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #727272;
+}
+.Features-text button{
+    background-color: #FF900E;
+    color: #FFFFFF;
+    font-size: medium;
+    padding: 9px;
+    margin: 16px 0;
+    border:none;
+    border-radius: 8px;
+}
+.second-features{
+    display: flex;
+    margin: 130px auto;
+}
+.second-features-top{
+    margin-right: 50px;
+}
+.second-features-top h1{
+    font-size: 45px;
+    font-weight: 700;
+    border-left: 5px solid rgba(255, 144, 14, 1);
+    padding: 0 21px;
+    margin-bottom: 20px;
+}
+.second-features-top .top-p{
+    color:rgba(114, 114, 114, 1);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.second-features-card{
+    padding: 30px;
+    margin: 20px;
+    box-shadow: 0px 5px 10px  rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+}
+.second-features-card h2{
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.img-box{
+    position: relative;
+}
+.img-box .h{
+    padding: 20px;
+}
+.Experience{
+    position: absolute;
+    bottom:5px;
+    left: -35px;
+    width: 250px;
+    font-size: 60px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: #FF900E;
+    color: #FFFFFF;
+}
+.Experience .ex{
+    font-size: 20px;
+}
+
+
+/* fact */
+.fact{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 130px;
+}
+.fact-top{
+    width: 600px;
+}
+.fact-bottom{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+
+}
+.fact-card{
+    text-align: center;
+    border: 3px solid sandybrown ;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 12px;
+}
+.sponsor-top{
+    width: 600px;
+    text-align: center;
+    margin: 100px auto;
+}
+.sponsor-top h1{
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.sponsor-top p{
+    color: #727272;
+}
+.sponsor-img{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 130px;
+}
+footer{
+    width: 1280px;
+    background-color: antiquewhite;
+    text-align: center;
+    margin: 0 auto;
+}
+footer p{
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 130px;
+}
